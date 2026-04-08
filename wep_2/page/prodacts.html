@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <title>متجر لوفينغ هومز - المنتجات</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* تنسيق إضافي لشبكة المنتجات */
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .product-card {
+            border: 1px solid #ffe0b2;
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+            transition: 0.3s;
+            background: #fff;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(255, 111, 0, 0.2);
+        }
+        
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #f0f0f0;
+            /* خلفية مؤقتة مكان الصورة */
+        }
+        
+        .product-info {
+            padding: 15px;
+        }
+        
+        .price {
+            color: #e65100;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>المنتجات</h1>
+        <nav>
+            <a href="../index.html">الرئيسية</a>
+            <a href="services.html">الخدمات</a>
+            <a href="packages.html">الحزم</a>
+            <a href="prodacts.html">المنتجات</a>
+            <a href="contact.html">تواصل</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>أفضل المنتجات لكلبك المفضل</h2>
+        <p>اخترنا لكم مجموعة من المنتجات عالية الجودة لضمان راحة وسعادة أليفك.</p>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="../image/sarer.webp" alt="سرير كلاب فاخر">
+                <div class="product-info">
+                    <h3>سرير العظام المريح</h3>
+                    <p>سرير طبي مصمم لراحة مفاصل الكلب أثناء النوم العميق.</p>
+                    <p class="price">250 ريال</p>
+                    <button class="nav-button">إضافة للسلة</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="../image/images.jpg" alt="شامبو طبيعي للكلاب">
+                <div class="product-info">
+                    <h3>شامبو العناية الفائقة</h3>
+                    <p>مكونات طبيعية 100% تمنح الفرو لمعاناً ورائحة منعشة.</p>
+                    <p class="price">85 ريال</p>
+                    <button class="nav-button">إضافة للسلة</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="../image/meguad.webp" alt="مقود كلب متين">
+                <div class="product-info">
+                    <h3>مقود المشي الذكي</h3>
+                    <p>مقود مرن ومتين مخصص للمشيات الطويلة في الغابات.</p>
+                    <p class="price">120 ريال</p>
+                    <button class="nav-button">إضافة للسلة</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="../image/game.jpg" alt="لعبة ذكاء للكلاب">
+                <div class="product-info">
+                    <h3>لعبة التحدي الذهني</h3>
+                    <p>تساعد على تنمية ذكاء الكلب وإبقائه مشغولاً لساعات.</p>
+                    <p class="price">60 ريال</p>
+                    <button class="nav-button">إضافة للسلة</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="../image/food.png" alt="طعام كلاب عضوي">
+                <div class="product-info">
+                    <h3>وجبات "غورميه" العضوية</h3>
+                    <p>طعام جاف غني بالبروتينات والفيتامينات الضرورية.</p>
+                    <p class="price">180 ريال</p>
+                    <button class="nav-button">إضافة للسلة</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="../image/gps.webp" alt="طوق جي بي اس">
+                <div class="product-info">
+                    <h3>طوق التتبع (GPS)</h3>
+                    <p>لا تقلق أبداً، تتبع موقع أليفك بدقة عبر هاتفك المحمول.</p>
+                    <p class="price">450 ريال</p>
+                    <button class="nav-button">إضافة للسلة</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

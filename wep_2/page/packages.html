@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>لوفينغ هومز - حزم الإقامة</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .packages-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 40px 20px;
+        }
+        
+        .package-card {
+            background: white;
+            border-radius: 20px;
+            width: 300px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+        /* --- الكود المضاف لتنسيق الصور --- */
+        
+        .package-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            background-color: #f9f9f9;
+        }
+        
+        .premium {
+            border-color: #ff8c00;
+            transform: scale(1.05);
+            background: #fff8f0;
+        }
+        /* --- تنسيق مربع الطلبات الخاصة المضاف --- */
+        
+        .special-requests {
+            width: 100%;
+            height: 80px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ff8c00;
+            border-radius: 10px;
+            resize: none;
+            font-family: inherit;
+            font-size: 0.9em;
+            outline: none;
+            box-sizing: border-box;
+            /* لضمان عدم خروج المربع عن حدود البطاقة */
+        }
+        
+        .special-requests:focus {
+            border-color: #e65100;
+            box-shadow: 0 0 5px rgba(255, 140, 0, 0.3);
+        }
+        
+        .package-card h3 {
+            color: #e65100;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        
+        .price {
+            font-size: 2em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .features {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 30px;
+            text-align: right;
+        }
+        
+        .features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .features li::before {
+            content: "✔️ ";
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>حزم الإقامة والدلال 🐾</h1>
+        <nav>
+            <a href="../index.html">الرئيسية</a>
+            <a href="services.html">الخدمات</a>
+            <a href="packages.html">الحزم</a>
+            <a href="prodacts.html">المنتجات</a>
+            <a href="contact.html">تواصل</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 style="text-align: center; margin-top: 40px;">اختر الحزمة المثالية لصديقك الأليف</h2>
+
+        <div class="packages-container">
+
+            <div class="package-card">
+                <img src="../image/1day.png" alt="صورة حزمة اليوم الواحد" class="package-image">
+
+                <h3>حزمة اليوم الواحد</h3>
+                <div class="price">150 ريال <small>/يوم</small></div>
+                <ul class="features">
+                    <li>نشاطين بدنيين يومياً</li>
+                    <li>وصول لمنطقة اللعب الخارجية</li>
+                    <li>وجبة غداء عضوية</li>
+                    <li>رعاية بيطرية أساسية</li>
+                </ul>
+                <button class="nav-button">احجز الآن</button>
+            </div>
+
+            <div class="package-card premium">
+                <div style="background: #ff8c00; color: white; padding: 5px; border-radius: 10px; font-size: 0.8em; margin-bottom: 10px;">الأكثر طلباً</div>
+
+                <img src="../image/piii.png" alt="صورة الحزمة المميزة" class="package-image">
+
+                <h3>الحزمة المميزة</h3>
+                <div class="price">350 ريال <small>/يوم</small></div>
+                <ul class="features">
+                    <li>4 أنشطة ترفيهية يومياً</li>
+                    <li>إرسال صور وفيديوهات يومية للمالك</li>
+                    <li>جلسة سبا وحلاقة مجانية</li>
+                    <li>مكافآت غذائية فاخرة</li>
+                    <li>غرفة خاصة مع تلفزيون</li>
+                </ul>
+
+                <p style="text-align: right; font-size: 0.85em; color: #e65100; margin-bottom: 0;">متطلبات خاصة للحزمة:</p>
+                <textarea class="special-requests" placeholder="اكتب هنا أي تفاصيل أو خدمات إضافية ترغب بها لأليفك..."></textarea>
+
+                <button class="nav-button" style="background: #e65100;">احجز الآن</button>
+            </div>
+
+            <div class="package-card">
+                <img src="../image/Screenshot 2026-04-01 080819.png" alt="صورة الحزمة الكلاسيكية" class="package-image">
+
+                <h3>الحزمة الكلاسيكية</h3>
+                <div class="price">250 ريال <small>/يوم</small></div>
+                <ul class="features">
+                    <li>3 أنشطة يومياً</li>
+                    <li>جلسة تنظيف وتمشيط للفرو</li>
+                    <li>مراقبة بالكاميرات 24 ساعة</li>
+                    <li>تمشية في المراعي الخارجية</li>
+                </ul>
+                <button class="nav-button">احجز الآن</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Loving Homes - نهتم بأليفك كأنه فرد من عائلتنا</p>
+    </footer>
+
+</body>
+
+</html>
